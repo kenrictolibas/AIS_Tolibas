@@ -1,0 +1,6 @@
+{
+  "name": "AndamBag: AI-Powered Typhoon Go-Bag Readiness Checker",
+  "description": "AI-powered typhoon and flood go-bag readiness checker against the Office of Civil Defense (OCD) checklist for Cebu City barangays (UN SDG 13.1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
