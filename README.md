@@ -90,13 +90,13 @@ Developed by **Kenric Tolibas**, GE-FEL-AIS, University of San Carlos.
 _Replace these placeholders with actual captured screenshots before final submission:_
 
 ### Home Screen
-![AndamBag Home Screen](screenshots/home.png)
+<img width="800" alt="AndamBag Home Screen" src="https://github.com/user-attachments/assets/4787ab57-471f-40f3-a4a4-e654f5acb510" />
 
 ### Readiness Results
-![AndamBag Audit Results](screenshots/results.png)
+<img width="800" alt="AndamBag Audit Results" src="https://github.com/user-attachments/assets/bd6fe9da-580f-4f4b-8e17-4567cff35db9" />
 
 ### Error & Recovery State
-![AndamBag Error Card](screenshots/error.png)
+<img width="800" alt="AndamBag Error Card" src="https://github.com/user-attachments/assets/a0498ace-9b4f-4efd-9873-97f7ef8d5ae1" />
 
 ## Safety & Advisories
 
